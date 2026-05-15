@@ -17,8 +17,8 @@
     </developer>
   </developers>
   <scm>
-    <url>https://github.com/clojure-quant/demo-data/</url>
-    <connection>scm:git:git://github.com/clojure-quant/demo-data.git</connection>
-    <developerConnection>scm:git:ssh://git@github.com/clojure-quant/demo-data.git</developerConnection>
+    <url>https://github.com/clojure-quant/quanta-demo-data/</url>
+    <connection>scm:git:git://github.com/clojure-quant/quanta-demo-data.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/clojure-quant/quanta-demo-data.git</developerConnection>
   </scm>
 </project>
